@@ -1,0 +1,10 @@
+.pr-header { margin-bottom: 28px; }
+.pr-form { padding: 32px; display: flex; flex-direction: column; gap: 0; }
+.pr-section { margin-bottom: 32px; padding-bottom: 32px; border-bottom: 1px solid #f1f5f9; }
+.pr-section:last-of-type { border-bottom: none; }
+.pr-section h2 { font-family: 'Playfair Display',serif; font-size: 20px; font-weight: 700; margin-bottom: 16px; }
+.pr-hint { font-size: 13px; color: #94a3b8; margin-bottom: 10px; }
+.pr-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.img-preview { width: 100%; max-height: 200px; object-fit: cover; border-radius: 8px; margin-top: 10px; border: 1px solid #e2e8f0; }
+.pr-footer { display: flex; justify-content: flex-end; gap: 12px; padding-top: 8px; }
+@media (max-width: 600px) { .pr-grid { grid-template-columns: 1fr; } }
